@@ -1,0 +1,36 @@
+.container{
+    display: flex;
+    background-color: aqua;
+    height: 700px;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height:150px;
+    width: 150px;
+    border: 2px solid black;
+}
+.box1{
+    background-color: red;
+    /* flex-grow: 1; */
+    /* order: 10; */
+}
+.box2{
+    background-color: blue;
+    /* flex-grow:4; */
+    /* flex-shrink:2; */
+    /* flex-basis:300px; */
+}
+.box3{
+    background-color:green;
+    /* order: -1; */
+    /* align-self: flex-end; */
+    flex: 2 2 200px;
+}
+.box4{
+    background-color: yellow;
+}
+/* Desktop */
+/* Tablet */
+/* Mobile */

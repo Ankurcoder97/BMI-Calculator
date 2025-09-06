@@ -1,0 +1,72 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    background-color: rgb(243, 239, 239);
+}
+.top{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    background-color:white;
+}
+.searching{
+  width: 500px;
+  height: 20px;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  margin-left: 600px;
+  background-color: rgb(206, 198, 198);
+  font-weight: bold;
+  color: grey;
+  font-size: 20px;
+}
+.search{
+    margin-top: 20px;
+}
+.search>button{
+    padding: 0.5rem;
+    font-size: 1.5rem;
+    border-radius: 0.5rem;
+}
+.icon>img{
+    height: 40px;
+    width: 40px;
+    margin-top:20px
+}
+.bigcard{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top:50px;
+}
+.order{
+    display:flex;
+    margin-left:180px;
+    margin-top:30px;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+.dine{
+    margin-left: 20px;
+}
+.options{
+    margin-top:20px;
+    margin-left:180px;
+
+}
+.options>button{
+    padding: 0.5rem;
+    border-radius: 1rem;
+    font-weight: bold;
+    background-color: rgba(254, 250, 250,1.5);
+    border: 0;
+    color: rgb(84, 81, 81);
+    font-size: 1rem;
+    border-color: rgb(209, 201, 201,2);
+}
+.card1>img{
+    height: 300px;
+    width: 300px;
+}

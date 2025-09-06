@@ -1,0 +1,38 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+      align-items: center;
+    justify-content: center;
+}
+
+
+.container{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 2rem;
+}
+.first{
+ display: flex;
+ margin-top: 10px;
+ margin-left: 10px;
+}
+.container2 ,.container4{
+    margin-left:2rem;
+}
+
+

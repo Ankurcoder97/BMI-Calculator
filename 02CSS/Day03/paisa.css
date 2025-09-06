@@ -1,0 +1,14 @@
+h1{
+    /* Viewport Width -> % of Viewport width */
+    font-size: 10vw;
+    font-weight: 500;
+    font-style: italic;
+    font-variant:normal;
+    text-transform:uppercase;
+}
+p{
+    line-height: 20px;
+    letter-spacing: 2px ;
+    font-stretch: expanded;
+}
+ 

@@ -1,0 +1,16 @@
+h2{
+    background-color: aqua;
+    border: 5px;
+    border-style: solid;
+    width: 50vw;
+    height: 200px;
+    border-radius: 20px;
+    /* shortcurt */
+    /* border: 5px brown solid */
+    /* When we have 2 option for border width it will be allocated to top & bottom and left& right  */
+    /* When we have 3 value for border then first value and last value denotes top and bottom simulatneously and middle value will denote left and right both */
+    /* When we have 4 valuie for border then  it will be assigned in clock direction*/
+}
+ul{
+    background-color: pink;
+}

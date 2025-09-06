@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+}
+.container{
+    background-color: wheat;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 200px;
+    width: 200px;
+    background-color: chocolate;
+    font-size: 4rem;
+    border:5px black solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition-property: all;
+    transition-duration: 3s;
+    transition-timing-function: liner;
+
+}
+.box:hover{
+    /* /* transform: translate(-200px,300px);
+    transform: scale(2,3);
+ 
+    /* transform: skew(40deg); */
+    /* transform: translate(200px,300px) scale(2); */
+       transform: rotate(45deg); 
+       transform-origin: bottom right;
+}
+/* Single translate value: X axis */
+/* double value in translate:X axis Y axis */
+/* X-axis: positive:right ,else left */
+/* Y-axis: positive bottom ,else top */
+/* Scale single value,it will scale by x */
+/* Scale 2 values x and y,it will increase width by x times and height by y times  */

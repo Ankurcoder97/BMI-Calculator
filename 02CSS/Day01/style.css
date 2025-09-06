@@ -1,0 +1,27 @@
+h1{
+    color: aquamarine;
+    background-color: black;
+
+}
+
+ul{
+    color: blue;
+    background-color: azure;
+}
+/* (. Class name) select by class name */
+.first{
+    
+     background-color: blue;
+ 
+
+    }
+    .second{
+        background-color: blueviolet;
+    }
+    /* Select by ID,(ID is unique) #name_of_ID */
+    #third{
+        background-color: bisque;
+    }
+    #fourth{
+        background-color: chartreuse;
+    }

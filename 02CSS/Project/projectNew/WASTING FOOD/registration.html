@@ -1,0 +1,118 @@
+<html>
+  <head>
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="" />
+    <link
+      rel="stylesheet"
+      as="style"
+      onload="this.rel='stylesheet'"
+      href="https://fonts.googleapis.com/css2?display=swap&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900&amp;family=Work+Sans%3Awght%40400%3B500%3B700%3B900"
+    />
+
+    <title>Registration Page</title>
+    <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64," />
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  </head>
+  <body>
+    <div
+      class="relative flex size-full min-h-screen flex-col bg-[#f9fbfa] group/design-root overflow-x-hidden"
+      style='--checkbox-tick-svg: url(&apos;data:image/svg+xml,%3csvg viewBox=%270 0 16 16%27 fill=%27rgb(16,25,20)%27 xmlns=%27http://www.w3.org/2000/svg%27%3e%3cpath d=%27M12.207 4.793a1 1 0 010 1.414l-5 5a1 1 0 01-1.414 0l-2-2a1 1 0 011.414-1.414L6.5 9.086l4.293-4.293a1 1 0 011.414 0z%27/%3e%3c/svg%3e&apos;); font-family: "Work Sans", "Noto Sans", sans-serif;'
+    >
+      <div class="layout-container flex h-full grow flex-col">
+        <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#e9f1ec] px-10 py-3">
+          <div class="flex items-center gap-4 text-[#101914]">
+            <div class="size-4">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M6 6H42L36 24L42 42H6L12 24L6 6Z" fill="currentColor"></path></svg>
+            </div>
+            <h2 class="text-[#101914] text-lg font-bold leading-tight tracking-[-0.015em]">EcoPlate</h2>
+          </div>
+          <div class="flex flex-1 justify-end gap-8">
+            <div class="flex items-center gap-9">
+              <a class="text-[#101914] text-sm font-medium leading-normal" href="APP.html">Home</a>
+              <a class="text-[#101914] text-sm font-medium leading-normal" href="about.html">About</a>
+              <a class="text-[#101914] text-sm font-medium leading-normal" href="contact.html">Contact</a>
+            </div>
+            <button
+              class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-[#94e0b2] text-[#101914] text-sm font-bold leading-normal tracking-[0.015em]"
+            >
+              <span class="truncate">Login</span>
+            </button>
+          </div>
+        </header>
+        <div class="px-40 flex flex-1 justify-center py-5">
+          <div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+            <div class="flex flex-wrap justify-between gap-3 p-4"><p class="text-[#101914] tracking-light text-[32px] font-bold leading-tight min-w-72">Registration</p></div>
+            <h2 class="text-[#101914] text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">For Restaurants</h2>
+            <p class="text-[#101914] text-base font-normal leading-normal pb-3 pt-1 px-4">
+              Join our platform to reduce food waste and connect with NGOs. Follow these steps to register your restaurant:
+            </p>
+            <div class="px-4">
+              <label class="flex gap-x-3 py-3 flex-row">
+                <input
+                  type="checkbox"
+                  class="h-5 w-5 rounded border-[#d3e3da] border-2 bg-transparent text-[#94e0b2] checked:bg-[#94e0b2] checked:border-[#94e0b2] checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 focus:border-[#d3e3da] focus:outline-none"
+                />
+                <p class="text-[#101914] text-base font-normal leading-normal">Provide restaurant details (name, address, contact).</p>
+              </label>
+              <label class="flex gap-x-3 py-3 flex-row">
+                <input
+                  type="checkbox"
+                  class="h-5 w-5 rounded border-[#d3e3da] border-2 bg-transparent text-[#94e0b2] checked:bg-[#94e0b2] checked:border-[#94e0b2] checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 focus:border-[#d3e3da] focus:outline-none"
+                />
+                <p class="text-[#101914] text-base font-normal leading-normal">Specify types of surplus food available.</p>
+              </label>
+              <label class="flex gap-x-3 py-3 flex-row">
+                <input
+                  type="checkbox"
+                  class="h-5 w-5 rounded border-[#d3e3da] border-2 bg-transparent text-[#94e0b2] checked:bg-[#94e0b2] checked:border-[#94e0b2] checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 focus:border-[#d3e3da] focus:outline-none"
+                />
+                <p class="text-[#101914] text-base font-normal leading-normal">Agree to terms and conditions.</p>
+              </label>
+            </div>
+            <div class="flex px-4 py-3 justify-start">
+              <button
+                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-[#94e0b2] text-[#101914] text-sm font-bold leading-normal tracking-[0.015em]"
+              >
+                <a href="restlogin.html" class="truncate">Register Now</a>
+              </button>
+            </div>
+            <h2 class="text-[#101914] text-[22px] font-bold leading-tight tracking-[-0.015em] px-4 pb-3 pt-5">For NGOs</h2>
+            <p class="text-[#101914] text-base font-normal leading-normal pb-3 pt-1 px-4">
+              Register your NGO to receive surplus food from restaurants and help those in need. Follow these steps:
+            </p>
+            <div class="px-4">
+              <label class="flex gap-x-3 py-3 flex-row">
+                <input
+                  type="checkbox"
+                  class="h-5 w-5 rounded border-[#d3e3da] border-2 bg-transparent text-[#94e0b2] checked:bg-[#94e0b2] checked:border-[#94e0b2] checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 focus:border-[#d3e3da] focus:outline-none"
+                />
+                <p class="text-[#101914] text-base font-normal leading-normal">Provide NGO details (name, address, contact).</p>
+              </label>
+              <label class="flex gap-x-3 py-3 flex-row">
+                <input
+                  type="checkbox"
+                  class="h-5 w-5 rounded border-[#d3e3da] border-2 bg-transparent text-[#94e0b2] checked:bg-[#94e0b2] checked:border-[#94e0b2] checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 focus:border-[#d3e3da] focus:outline-none"
+                />
+                <p class="text-[#101914] text-base font-normal leading-normal">Specify food handling and distribution capabilities.</p>
+              </label>
+              <label class="flex gap-x-3 py-3 flex-row">
+                <input
+                  type="checkbox"
+                  class="h-5 w-5 rounded border-[#d3e3da] border-2 bg-transparent text-[#94e0b2] checked:bg-[#94e0b2] checked:border-[#94e0b2] checked:bg-[image:--checkbox-tick-svg] focus:ring-0 focus:ring-offset-0 focus:border-[#d3e3da] focus:outline-none"
+                />
+                <p class="text-[#101914] text-base font-normal leading-normal">Agree to terms and conditions.</p>
+              </label>
+            </div>
+            <div class="flex px-4 py-3 justify-start">
+              <button
+                class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-10 px-4 bg-[#94e0b2] text-[#101914] text-sm font-bold leading-normal tracking-[0.015em]"
+              >
+                <a href="ngologin.html" class="truncate">Register Now</>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

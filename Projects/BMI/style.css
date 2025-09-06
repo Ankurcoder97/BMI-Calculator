@@ -1,0 +1,33 @@
+body{
+    margin:0%;
+    padding:0%;
+    box-sizing: border-box;
+    display: flex;
+    background-color: azure;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.BMI{
+    background-color: bisque;
+    padding: 5rem;
+    border: 2rem;
+    border-radius: 10px;
+}
+#height,#Weight{
+    font-size: 30px;
+    padding: 1.3rem;
+}
+.rs{
+    text-align: center;
+   margin-top: 20px;
+
+}
+#Result{
+    font-size: 2rem;
+}
+#find{
+   text-align: center; 
+      margin-top: 20px;
+       font-size: 2rem;
+}

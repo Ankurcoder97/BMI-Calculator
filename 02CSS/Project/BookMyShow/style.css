@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.logo{
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(215, 46, 46);
+    padding: 2rem;
+}
+h1{
+    color: white;
+}
+.right button{
+    margin-left: 0.8rem;
+    font-size: 1.5rem;
+    color: white;
+    background-color: rgb(215, 46, 46);
+    border: None;
+   padding-top: .3 rem;
+   cursor: pointer;
+}
+.search{
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(180, 171, 171);
+}
+.searching{
+    width: 400px;
+    max-width: 60%;
+    margin-right: 0.8rem;
+    padding: 0.5rem;
+    border-radius: 5px;
+}
+.search>button{
+    font-size:1.5rem ;
+    background-color:rgb(215, 46, 46);
+    color: white;
+    padding: 0.5rem;
+    border-radius: 10px;
+    border-color:rgb(215, 46, 46); ;
+}
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-image: url(https://media.istockphoto.com/id/1302499179/vector/realistic-3d-film-strip-cinema-on-blue-background-with-place-for-text-modern-3d-isometric.jpg?s=612x612&w=0&k=20&c=ekfhQYcRwVnl-yHeieIHTLXehHUL2bD6ioaGn7Q3Nf4=);
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+.hero>h2{
+    background-color: black;
+    color: white;
+    margin-bottom: 1rem;
+    cursor: pointer;
+}
+.hero> button{
+    font-size: 2rem;
+    background-color: red;
+    color: white;
+    border-radius: 5px;
+    padding: 0.8rem;
+    cursor: pointer;
+}
+.Mover{
+    text-align: center;
+    padding: 1rem;
+}
+.mover>h2{
+    font-size: 3rem;
+    font-weight: bold;
+
+}
+.images{
+    height: 400px;
+}
+.movie{
+    display: flex;
+    /* justify-content: center; */
+    overflow-x: scroll;
+    /* stop overflow in horizontal direction */
+}
+.card{
+    border: 0.5rem solid rgb(208, 199, 199) ;
+    background-color:rgb(208, 199, 199) ;
+    text-align: center;
+    margin-left: 1rem;
+    border-radius: 10px;
+}
+.card>h3{
+    font-size: 2rem;
+}
+.bot{
+    margin-top: 2rem;
+    text-align: center;
+}
+.bot>img{
+    max-width: 80%;
+}
+@media(max-width:650px) {
+    .logo{
+        flex-direction: column;
+        align-items: center;
+    }
+    .movie{
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}

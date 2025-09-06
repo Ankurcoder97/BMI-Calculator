@@ -1,0 +1,42 @@
+/* Change by RGB */
+/* 0-255 */
+h1{
+    color:rgba(211, 143, 228,1);
+    background-color: aquamarine;
+    /* font family-> child,child,..., Parent */
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+    /* Font size->
+        Pixel size is determined by by your device
+        pixel px
+        em->  relative font 4x more than parent
+        rem->  relative font 4x more than root(html font size)
+        percent(%)-> x% of font size of parent
+
+     */
+    font-size: 40px;
+    /* font-size: 4em;
+    font-size: 4rem;
+    font-size: 80%; */
+
+
+}
+body{
+    background-color: bisque;
+    /*background-image: url(https://static.thehoneycombers.com/wp-content/uploads/sites/2/2022/07/best-gyms-singapore-sam-moghadam-khamseh-unsplash.jpg);
+    /* Fixed size of background image(To cover entire element) */
+    /* background-size: cover; */
+    /* Prevents the image from repeating */
+   /* background-repeat: no-repeat;*/
+}
+h3{
+    /* Using heaxdecimal value */
+    /* #use-> 6 character(0-f) */
+    color: #1b3882ff;
+}
+/* HSL (Hue -> 0 to 360) Saturation(0 to 100%) light(0 to 100%) */
+p{
+    color: hsla(97, 48%, 41%,0.4);
+}
+ /* name, rgb, hexdecimal, HSL */
+ /* a means alpha  */

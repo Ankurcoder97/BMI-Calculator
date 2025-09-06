@@ -1,0 +1,45 @@
+*{
+    margin:0%;
+    padding:0%;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20rem;
+    font-size: 4rem;
+    padding: 50px;
+}
+.quote-Box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    margin-top: 2rem;
+ 
+}
+.container{
+    height:400px;
+    width: 900px;
+   margin-left:400px;
+   border-radius: 20px;
+}
+.container:hover{
+    background-color:rgb(234, 234, 234);
+}
+button{
+    background-color: blue;
+    border-radius: 5px;
+    padding: 6px;
+    color: white;
+    margin-top: 60px;
+    margin-left:370px;
+    font-size: 1rem;
+}

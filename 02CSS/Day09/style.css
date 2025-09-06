@@ -1,0 +1,148 @@
+*{
+    margin:0px;
+}
+body{
+    background-color: rgb(253,243,243);
+}
+.card{
+    display: inline-block;
+    margin-left: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    border: 10px ;
+    border: 20px solid rgb(253,243,243);
+    border-radius: 20px;
+}
+.box{
+display: inline-block;
+}
+.Resturant{
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.img{
+    height: 250px;
+    width: auto;
+    border-radius: 20px;
+}
+.Image{
+    position: relative;
+}
+.name{
+    font-size: 20px;
+    font-weight: bold;
+
+}
+.rating{
+    background-color: green;
+    height:20px;
+    padding:5px;
+    position: absolute;
+    right: 5px;
+    color: white;
+    border-radius: 8px;
+}
+.food{
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.price{
+    padding: 5px;
+    position: absolute;
+    right: 5px;
+}
+.location{
+    position: relative;
+     margin-top: 10px;
+    margin-bottom: 10px;
+}
+.Distance{
+    padding: 5px;
+    position: absolute;
+    right: 5px;
+}
+.card:hover{
+    /* transform:  scale(1.1); */
+     background-color: white;
+    border-color: white;
+
+}
+.Distance{
+    font-weight: bold;
+    color: black;
+    font-size: 14px;
+}
+.food,.place{
+    font-size: 16px;
+    color: rgb(183, 180, 180);
+}
+.off{
+    font-size: 30px;
+    color: white;
+    background-color: rgba(5, 112, 243, 0.716);
+    position:absolute;
+    bottom: 10px;
+    left: 5px;
+}
+.first{
+    margin-left: 200px;
+    margin-bottom: 20px;
+}
+.second{
+    padding-bottom: 10px;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+}
+.brand{
+    color: rgb(180, 3, 3);
+    margin-right: 50px;
+    font-weight: bold;
+    font-size: 30px;
+}
+.searching{
+    width: 400px;
+    height: 30px;
+     margin-right: 50px;
+     position: relative;
+     bottom: 13px;
+}
+button{
+    height: 50px ;
+    width: 80px;
+    position: relative;
+    bottom: 10px;
+    font-size: 15px;
+    margin-right: 50px;
+    background-color: white;
+    border: none;
+    color: rgb(107, 101, 101);
+}
+.head{
+    background-color: white;
+}
+.img3{
+    height: 70px;
+    width: 70px;
+}
+.dine{
+    position: relative;
+    bottom: 22px;
+    left: 5px;
+    font-size: 20px;
+    color: rgb(155, 145, 145);
+}
+.delivery{
+   margin-left: 50px;
+   margin-right: 50px;
+}
+.dining{
+    margin-left: 200px;
+}
+.third
+{
+    height: 500px;
+    background-color: grey;
+}

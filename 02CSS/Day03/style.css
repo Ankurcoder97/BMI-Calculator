@@ -1,0 +1,24 @@
+h1{
+    background-color: bisque;
+}
+/* Element tag */
+#first{
+    background-color: blueviolet;
+}
+/* ID */
+.first{
+    background-color: aqua;
+}
+/* Class */
+body h1{
+    background-color: brown;
+}
+/* Descendent */
+h1[draggable="true"]{
+    background-color: chocolate !important;
+}
+/* Attribute selector */
+body > h1{
+    background-color: crimson;
+}
+/* child */

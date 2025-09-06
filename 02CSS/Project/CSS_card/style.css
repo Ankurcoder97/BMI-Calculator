@@ -1,0 +1,22 @@
+*{
+    margin: 0px;
+}
+.container{
+    display: inline-block;
+    background-color: rgb(4, 130, 130);
+    padding: 20px;
+    margin-left: 20px;
+    margin-top: 20px;
+    height: 29vw;
+}
+img{
+    display: inline-block;
+    height: 20vw;
+    width:  20vw;
+    position: absolute;
+    top: 0px;
+    left:0px;
+    right:0px;
+    padding:70px;
+    background-color: blue;
+}

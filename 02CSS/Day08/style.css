@@ -1,0 +1,88 @@
+*{
+    margin:0px;
+}
+body{
+    background-color: rgb(253,243,243);
+}
+.card{
+    display: inline-block;
+    margin-left: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    border: 10px ;
+    border: 20px solid rgb(253,243,243);
+    border-radius: 20px;
+}
+.box{
+display: inline-block;
+}
+.Resturant{
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.img{
+    height: 250px;
+    width: auto;
+    border-radius: 20px;
+}
+.Image{
+    position: relative;
+}
+.name{
+    font-size: 20px;
+    font-weight: bold;
+
+}
+.rating{
+    background-color: green;
+    height:20px;
+    padding:5px;
+    position: absolute;
+    right: 5px;
+    color: white;
+    border-radius: 8px;
+}
+.food{
+    position: relative;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.price{
+    padding: 5px;
+    position: absolute;
+    right: 5px;
+}
+.location{
+    position: relative;
+     margin-top: 10px;
+    margin-bottom: 10px;
+}
+.Distance{
+    padding: 5px;
+    position: absolute;
+    right: 5px;
+}
+.card:hover{
+    /* transform:  scale(1.1); */
+     background-color: white;
+    border-color: white;
+
+}
+.Distance{
+    font-weight: bold;
+    color: black;
+    font-size: 14px;
+}
+.food,.place{
+    font-size: 16px;
+    color: rgb(183, 180, 180);
+}
+.off{
+    font-size: 30px;
+    color: white;
+    background-color: rgba(5, 112, 243, 0.716);
+    position:absolute;
+    bottom: 10px;
+    left: 5px;
+}

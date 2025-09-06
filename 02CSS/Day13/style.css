@@ -1,0 +1,30 @@
+.container{
+    height: 800px;
+    width: 800px;
+    background-color: aqua;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    height: 300px;
+    width: 300px;
+    background-color: orange;
+    margin: 10px;
+    transition-property:background-color;
+    transition-duration: 3s;
+    transition-timing-function: ease-out;
+}
+
+.box:hover{
+    background-color: black;
+}
+
+
+     /* box-shadow: 5px 10px ; horizontal and vertiacl
+      box-shadow: 5px 10px red; horizontal and vertiacl and color
+    box-shadow: 5px 10px 5px red; horizontal and vertiacl, and color and blur value */
+    /* box-shadow: 5px 10px 5px  20px red; */
+    /* box-shadow: inset 10px 10px red; */
+/* box-shadow: h-offset v-offset blur-radius spread-radius color */

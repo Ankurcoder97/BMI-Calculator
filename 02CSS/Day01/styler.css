@@ -1,0 +1,26 @@
+/* Universal selector */
+/* *{
+    background-color: aqua;
+    color: brown;
+} */
+
+/* Group selector */
+ /* h1,h2,p, #third{
+    background-color: aqua;
+ } */
+
+ 
+ /* Select by attribute */
+ h2[draggable="true"]{
+    background-color: aqua;
+ }
+
+ /* Select by decendent -> see the child and their internal */
+ /* section p{
+    background-color: aqua;
+ } */
+
+ /* Select by child -> only see the child not see in the internal*/
+ section > p{
+    background-color: aqua;
+ }
